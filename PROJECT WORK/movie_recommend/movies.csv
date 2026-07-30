@@ -1,0 +1,31 @@
+movieId,title,genres
+1,Toy Story,Animation|Adventure|Comedy|Family
+2,Jumanji,Adventure|Fantasy|Family
+3,Heat,Action|Crime|Thriller
+4,The Lion King,Animation|Adventure|Drama|Family
+5,Pulp Fiction,Crime|Drama|Thriller
+6,Forrest Gump,Drama|Romance|Comedy
+7,The Matrix,Action|Sci-Fi
+8,Titanic,Drama|Romance
+9,Finding Nemo,Animation|Adventure|Comedy|Family
+10,The Dark Knight,Action|Crime|Thriller|Drama
+11,Inception,Action|Sci-Fi|Thriller
+12,The Notebook,Drama|Romance
+13,Shrek,Animation|Adventure|Comedy|Family
+14,Gladiator,Action|Adventure|Drama
+15,The Hangover,Comedy
+16,Interstellar,Sci-Fi|Drama|Adventure
+17,La La Land,Drama|Romance|Comedy|Musical
+18,Avengers Endgame,Action|Adventure|Sci-Fi
+19,The Godfather,Crime|Drama
+20,Coco,Animation|Adventure|Family|Musical
+21,John Wick,Action|Crime|Thriller
+22,Up,Animation|Adventure|Comedy|Family
+23,Se7en,Crime|Thriller|Drama
+24,The Conjuring,Horror|Thriller
+25,Get Out,Horror|Thriller|Mystery
+26,Coraline,Animation|Fantasy|Horror|Family
+27,Mad Max Fury Road,Action|Adventure|Sci-Fi
+28,Whiplash,Drama|Music
+29,The Grand Budapest Hotel,Comedy|Drama
+30,Parasite,Drama|Thriller|Comedy
